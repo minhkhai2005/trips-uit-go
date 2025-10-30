@@ -19,7 +19,7 @@ WORKDIR /trips-uit-go
 # Copy the SQL files into the Docker init directory
 # Any .sql or .sh files placed in /docker-entrypoint-initdb.d
 # will be automatically executed during first container startup
-RUN cp '/trips-uit-go/trip_service.pgsql' /docker-entrypoint-initdb.d/
+RUN cp '/trips-uit-go/trip_service.sql' /docker-entrypoint-initdb.d/
 
 # Expose PostgreSQL default port
 EXPOSE 5432
